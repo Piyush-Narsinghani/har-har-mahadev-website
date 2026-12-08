@@ -17,7 +17,7 @@ MAPS_URL = ("https://www.google.com/maps/search/?api=1&query="
             "Har+Har+Mahadev+Travels+Near+Old+Bus+Stand+Shimla+Himachal+Pradesh+171001")
 
 CSS = """
-:root{--navy:#0b2a4a;--navy2:#143d66;--saffron:#f5a623;--cream:#fff8ee;--ink:#1d2733;--muted:#5b6777;--line:#e3e8ef}
+:root{--navy:#17365D;--navy2:#0F6B78;--saffron:#f5a623;--cream:#fff8ee;--ink:#1d2733;--muted:#5b6777;--line:#e3e8ef}
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
 img{max-width:100%;display:block}
@@ -35,7 +35,7 @@ nav a{color:#fff;text-decoration:none;font-size:15px;padding:4px 0;display:inlin
 nav a:hover,nav a.active{color:var(--saffron)}
 .strip{background:var(--saffron);color:var(--navy);font-size:14px;padding:7px 0;text-align:center;font-weight:600}
 .strip a{color:var(--navy)}
-.hero{background:linear-gradient(rgba(11,42,74,.72),rgba(11,42,74,.72)),url(assets/1.jpeg) center 35%/cover;color:#fff;padding:96px 0;text-align:center}
+.hero{background:linear-gradient(rgba(23,54,93,.72),rgba(23,54,93,.72)),url(assets/1.jpeg) center 35%/cover;color:#fff;padding:96px 0;text-align:center}
 .hero h1{color:#fff;font-size:42px;margin:0 0 12px}
 .hero p{font-size:19px;max-width:700px;margin:0 auto 26px;color:#e7f0fa}
 .page-hero{background:var(--navy);color:#fff;padding:52px 0;text-align:center}
@@ -52,20 +52,20 @@ h3{font-size:19px;margin:0 0 8px}
 p{margin:0 0 14px}
 .lead{font-size:18px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:0 2px 8px rgba(11,42,74,.05)}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:0 2px 8px rgba(23,54,93,.05)}
 .card img{width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:14px}
 .tag{display:inline-block;background:var(--cream);color:var(--navy);border:1px solid #f0d9a8;border-radius:20px;font-size:13px;padding:2px 10px;margin:2px 4px 2px 0}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
-.split img{border-radius:14px;box-shadow:0 6px 20px rgba(11,42,74,.15)}
+.split img{border-radius:14px;box-shadow:0 6px 20px rgba(23,54,93,.15)}
 ul.check{list-style:none;padding:0;margin:0}
 ul.check li{padding:6px 0 6px 28px;position:relative}
 ul.check li:before{content:"✓";position:absolute;left:0;color:var(--saffron);font-weight:800}
 ol.steps{padding-left:22px}
 ol.steps li{margin-bottom:10px}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(11,42,74,.05);font-size:15px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(23,54,93,.05);font-size:15px}
 th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
 th{background:var(--navy);color:#fff}
-form.booking{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 4px 16px rgba(11,42,74,.07)}
+form.booking{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 4px 16px rgba(23,54,93,.07)}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 label{display:block;font-size:14px;font-weight:600;color:var(--navy);margin-bottom:4px}
 input,select,textarea{width:100%;padding:10px 12px;border:1px solid #c9d3df;border-radius:8px;font:inherit;margin-bottom:12px;background:#fff}
@@ -86,7 +86,15 @@ footer h4{color:#fff;margin:0 0 8px}
  nav{justify-content:center;gap:4px 12px}
  nav a{font-size:14px}
  .top{justify-content:center}
+ .strip{font-size:13px;line-height:1.7}
+ .strip .em{display:none}
+ .strip a[href^="tel:"]{display:inline-block;padding:6px 4px}
+ .card img{height:150px}
+ .cta-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:8px 10px;background:#fff;box-shadow:0 -2px 10px rgba(23,54,93,.15)}
+ body{padding-bottom:64px}
 }
+.cta-bar{display:none}
+.cta-bar a{flex:1;text-align:center;padding:12px 8px;min-height:44px;border-radius:8px;font-weight:700;text-decoration:none;color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center}
 """
 
 NAV = [
@@ -108,7 +116,7 @@ def header(active):
         for href, label in NAV
     )
     return f"""
-<div class="strip">Call / WhatsApp <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a> &nbsp;|&nbsp; <a href="mailto:{EMAIL}">{EMAIL}</a> &nbsp;|&nbsp; Serving all of India on selected routes</div>
+<div class="strip">Call / WhatsApp <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a><span class="em"> &nbsp;|&nbsp; <a href="mailto:{EMAIL}">{EMAIL}</a></span> &nbsp;|&nbsp; Serving all of India on selected routes</div>
 <header><div class="wrap top">
   <a class="brand" href="index.html"><img src="assets/logo.jpeg" alt="Har Har Mahadev Tours and Travels logo">
     <span><b>Har Har Mahadev</b><small>Tours &amp; Travels</small></span></a>
@@ -176,6 +184,9 @@ def page(filename, title, desc, active, body):
 {header(filename)}
 {body}
 {footer()}"""
+    bar = ('<div class="cta-bar"><a href="tel:' + PHONE_TEL + '" style="background:var(--navy)">Call now</a>'
+           '<a href="https://wa.me/' + WA_NUMBER + '" style="background:#25d366">WhatsApp</a></div>')
+    html = html.replace("</body>", bar + "</body>")
     html = html.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
     with open(os.path.join(OUT, filename), "w", encoding="utf-8") as fh:
         fh.write(html)
@@ -228,13 +239,13 @@ FLEET = [
     ("Thar", "SUV", "4 passengers + driver", "Hill roads and adventurous mountain trips.", "assets/2.jpeg"),
     ("Renault Duster", "SUV", "5 passengers + driver", "Comfortable SUV travel for small families.", "assets/2.jpeg"),
     ("Mahindra Bolero", "Utility SUV", "7 passengers + driver (approx.)", "Rugged, roomy rides for groups and rough roads.", "assets/owner_with_car.jpeg"),
-    ("Tempo Traveller", "Group vehicle", "Layout-dependent, typically 12–17 seats", "Family and group tours; layout and luggage vary.", "assets/1.jpeg"),
+    ("Tempo Traveller", "Group vehicle", "Layout-dependent; common layouts 9–26 seats", "Family and group tours; layout and luggage vary.", "assets/1.jpeg"),
 ]
 
 
 def build():
     os.makedirs(OUT, exist_ok=True)
-    vehicle_names = [f[0] for f in FLEET]
+    vehicle_names = [f[0] for f in FLEET] + ["Mini bus", "Bus / coach"]
 
     # ---------- HOME ----------
     fleet_cards = "".join(
@@ -257,8 +268,38 @@ def build():
   <h1>Your Journey, Our Responsibility</h1>
   <p>Cars, SUVs, tempo travellers and buses for local, outstation, airport, pilgrimage and group travel. Safe rides. Memorable journeys.</p>
   <a class="btn" href="booking.html">Get a Quote</a>
-  <a class="btn alt" href="fleet.html">Explore Our Fleet</a>
+  <a class="btn alt" href="booking.html">Book a Cab</a>
   <a class="btn wa" href="https://wa.me/{WA_NUMBER}" target="_blank" rel="noopener">WhatsApp Us</a>
+ </div>
+</section>
+<section class="alt">
+ <div class="wrap" style="max-width:860px">
+  <h2>Quick booking</h2>
+  <p class="lead">Share your trip details. Your request opens in WhatsApp so our team can reply with a written quote.</p>
+  <form class="booking" onsubmit="sendWhatsApp(event)">
+   <div class="row">
+    <div><label for="q-name">Full name *</label><input id="q-name" name="name" required></div>
+    <div><label for="q-mobile">Mobile / WhatsApp *</label><input id="q-mobile" name="mobile" type="tel" required></div>
+   </div>
+   <div class="row">
+    <div><label for="q-pickup">Pickup address / landmark *</label><input id="q-pickup" name="pickup" required></div>
+    <div><label for="q-drop">Destination *</label><input id="q-drop" name="drop" required></div>
+   </div>
+   <div class="row">
+    <div><label for="q-date">Pickup date *</label><input id="q-date" name="date" type="date" required></div>
+    <div><label for="q-time">Pickup time *</label><input id="q-time" name="time" type="time" required></div>
+   </div>
+   <div class="row">
+    <div><label for="q-trip">Trip type *</label><select id="q-trip" name="trip"><option>Local (within city)</option><option>Outstation one-way</option><option>Outstation round trip</option><option>Multi-day tour</option><option>Airport / railway transfer</option><option>Group travel</option><option>Pilgrimage</option><option>Corporate / event</option></select></div>
+    <div><label for="q-vehicle">Preferred vehicle</label><select id="q-vehicle" name="vehicle"><option>Any suitable vehicle</option>{"".join(f"<option>{f[0]}</option>" for f in FLEET)}</select></div>
+   </div>
+   <div class="row">
+    <div><label for="q-adults">Passengers</label><input id="q-adults" name="adults" type="number" min="1" value="1"></div>
+    <div><label for="q-luggage">Luggage (count and size)</label><input id="q-luggage" name="luggage"></div>
+   </div>
+   <label style="font-weight:400"><input type="checkbox" required style="width:auto;margin-right:6px"> I agree to be contacted about this enquiry and have read the <a href="policies.html#privacy">Privacy Policy</a>.</label>
+   <button class="btn" type="submit" style="margin-top:8px">Send enquiry on WhatsApp</button>
+  </form>
  </div>
 </section>
 <section>
@@ -290,6 +331,13 @@ def build():
   <p class="lead">Vehicles available for booking. Assigned vehicle and seating are confirmed at booking.</p>
   <div class="grid">{fleet_cards}</div>
   <p style="margin-top:20px"><a href="fleet.html">View the full fleet →</a></p>
+ </div>
+</section>
+<section>
+ <div class="wrap">
+  <h2>Popular destinations</h2>
+  <p class="lead">Himachal Pradesh: Shimla, Manali, Dharamshala, Spiti · Uttarakhand: Haridwar, Rishikesh, Dehradun, Mussoorie, Nainital · Rajasthan: Jaipur, Udaipur, Jodhpur, Pushkar · Punjab and Haryana: Amritsar, Chandigarh, Kurukshetra · Delhi NCR</p>
+  <p><a href="tours.html">See tour packages and routes →</a></p>
  </div>
 </section>
 <section class="alt">
@@ -360,6 +408,8 @@ def build():
         f'<p>{best}</p><a class="btn" href="booking.html" style="font-size:14px;padding:8px 14px;color:var(--navy)">Request this vehicle</a></div>'
         for name, cat, seat, best, img in FLEET
     )
+    rows += ("<tr><td><strong>Mini bus</strong></td><td>Group vehicle</td><td>Common layouts around 18–32 seats</td><td>School, corporate, event and group movement.</td></tr>"
+             "<tr><td><strong>Bus / coach</strong></td><td>Group vehicle</td><td>Common layouts around 35–55 seats</td><td>Large groups and long-distance tours.</td></tr>")
     fleet = f"""
 <div class="page-hero"><div class="wrap"><h1>Our Fleet</h1><p>From hatchbacks and sedans to MPVs, SUVs and tempo travellers</p></div></div>
 <section><div class="wrap"><div class="grid">{cards}</div></div></section>
