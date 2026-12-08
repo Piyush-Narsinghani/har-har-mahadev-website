@@ -99,8 +99,38 @@ footer h4{color:#fff;margin:0 0 8px}
   <h1>Your Journey, Our Responsibility</h1>
   <p>Cars, SUVs, tempo travellers and buses for local, outstation, airport, pilgrimage and group travel. Safe rides. Memorable journeys.</p>
   <a class="btn" href="booking.html">Get a Quote</a>
-  <a class="btn alt" href="fleet.html">Explore Our Fleet</a>
+  <a class="btn alt" href="booking.html">Book a Cab</a>
   <a class="btn wa" href="https://wa.me/918278778923" target="_blank" rel="noopener">WhatsApp Us</a>
+ </div>
+</section>
+<section class="alt">
+ <div class="wrap" style="max-width:860px">
+  <h2>Quick booking</h2>
+  <p class="lead">Share your trip details. Your request opens in WhatsApp so our team can reply with a written quote.</p>
+  <form class="booking" onsubmit="sendWhatsApp(event)">
+   <div class="row">
+    <div><label for="q-name">Full name *</label><input id="q-name" name="name" required></div>
+    <div><label for="q-mobile">Mobile / WhatsApp *</label><input id="q-mobile" name="mobile" type="tel" required></div>
+   </div>
+   <div class="row">
+    <div><label for="q-pickup">Pickup address / landmark *</label><input id="q-pickup" name="pickup" required></div>
+    <div><label for="q-drop">Destination *</label><input id="q-drop" name="drop" required></div>
+   </div>
+   <div class="row">
+    <div><label for="q-date">Pickup date *</label><input id="q-date" name="date" type="date" required></div>
+    <div><label for="q-time">Pickup time *</label><input id="q-time" name="time" type="time" required></div>
+   </div>
+   <div class="row">
+    <div><label for="q-trip">Trip type *</label><select id="q-trip" name="trip"><option>Local (within city)</option><option>Outstation one-way</option><option>Outstation round trip</option><option>Multi-day tour</option><option>Airport / railway transfer</option><option>Group travel</option><option>Pilgrimage</option><option>Corporate / event</option></select></div>
+    <div><label for="q-vehicle">Preferred vehicle</label><select id="q-vehicle" name="vehicle"><option>Any suitable vehicle</option><option>Wagon R</option><option>Swift Dzire</option><option>Ertiga</option><option>Toyota Innova</option><option>Thar</option><option>Renault Duster</option><option>Mahindra Bolero</option><option>Tempo Traveller</option></select></div>
+   </div>
+   <div class="row">
+    <div><label for="q-adults">Passengers</label><input id="q-adults" name="adults" type="number" min="1" value="1"></div>
+    <div><label for="q-luggage">Luggage (count and size)</label><input id="q-luggage" name="luggage"></div>
+   </div>
+   <label style="font-weight:400"><input type="checkbox" required style="width:auto;margin-right:6px"> I agree to be contacted about this enquiry and have read the <a href="policies.html#privacy">Privacy Policy</a>.</label>
+   <button class="btn" type="submit" style="margin-top:8px">Send enquiry on WhatsApp</button>
+  </form>
  </div>
 </section>
 <section>
@@ -132,6 +162,13 @@ footer h4{color:#fff;margin:0 0 8px}
   <p class="lead">Vehicles available for booking. Assigned vehicle and seating are confirmed at booking.</p>
   <div class="grid"><div class="card"><img src="assets/2.jpeg" alt="Wagon R in the hills"><h3>Wagon R</h3><span class="tag">Hatchback</span><p style="margin-top:8px">Budget city rides and light luggage.</p></div><div class="card"><img src="assets/2.jpeg" alt="Swift Dzire in the hills"><h3>Swift Dzire</h3><span class="tag">Compact sedan</span><p style="margin-top:8px">Airport transfers, city use and short trips.</p></div><div class="card"><img src="assets/1.jpeg" alt="Ertiga in the hills"><h3>Ertiga</h3><span class="tag">MPV</span><p style="margin-top:8px">Families and longer journeys with more luggage.</p></div><div class="card"><img src="assets/1.jpeg" alt="Toyota Innova in the hills"><h3>Toyota Innova</h3><span class="tag">MPV</span><p style="margin-top:8px">Family holidays, outstation trips and extra luggage.</p></div></div>
   <p style="margin-top:20px"><a href="fleet.html">View the full fleet →</a></p>
+ </div>
+</section>
+<section>
+ <div class="wrap">
+  <h2>Popular destinations</h2>
+  <p class="lead">Himachal Pradesh: Shimla, Manali, Dharamshala, Spiti · Uttarakhand: Haridwar, Rishikesh, Dehradun, Mussoorie, Nainital · Rajasthan: Jaipur, Udaipur, Jodhpur, Pushkar · Punjab and Haryana: Amritsar, Chandigarh, Kurukshetra · Delhi NCR</p>
+  <p><a href="tours.html">See tour packages and routes →</a></p>
  </div>
 </section>
 <section class="alt">

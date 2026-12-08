@@ -239,13 +239,13 @@ FLEET = [
     ("Thar", "SUV", "4 passengers + driver", "Hill roads and adventurous mountain trips.", "assets/2.jpeg"),
     ("Renault Duster", "SUV", "5 passengers + driver", "Comfortable SUV travel for small families.", "assets/2.jpeg"),
     ("Mahindra Bolero", "Utility SUV", "7 passengers + driver (approx.)", "Rugged, roomy rides for groups and rough roads.", "assets/owner_with_car.jpeg"),
-    ("Tempo Traveller", "Group vehicle", "Layout-dependent, typically 12–17 seats", "Family and group tours; layout and luggage vary.", "assets/1.jpeg"),
+    ("Tempo Traveller", "Group vehicle", "Layout-dependent; common layouts 9–26 seats", "Family and group tours; layout and luggage vary.", "assets/1.jpeg"),
 ]
 
 
 def build():
     os.makedirs(OUT, exist_ok=True)
-    vehicle_names = [f[0] for f in FLEET]
+    vehicle_names = [f[0] for f in FLEET] + ["Mini bus", "Bus / coach"]
 
     # ---------- HOME ----------
     fleet_cards = "".join(
@@ -268,8 +268,38 @@ def build():
   <h1>Your Journey, Our Responsibility</h1>
   <p>Cars, SUVs, tempo travellers and buses for local, outstation, airport, pilgrimage and group travel. Safe rides. Memorable journeys.</p>
   <a class="btn" href="booking.html">Get a Quote</a>
-  <a class="btn alt" href="fleet.html">Explore Our Fleet</a>
+  <a class="btn alt" href="booking.html">Book a Cab</a>
   <a class="btn wa" href="https://wa.me/{WA_NUMBER}" target="_blank" rel="noopener">WhatsApp Us</a>
+ </div>
+</section>
+<section class="alt">
+ <div class="wrap" style="max-width:860px">
+  <h2>Quick booking</h2>
+  <p class="lead">Share your trip details. Your request opens in WhatsApp so our team can reply with a written quote.</p>
+  <form class="booking" onsubmit="sendWhatsApp(event)">
+   <div class="row">
+    <div><label for="q-name">Full name *</label><input id="q-name" name="name" required></div>
+    <div><label for="q-mobile">Mobile / WhatsApp *</label><input id="q-mobile" name="mobile" type="tel" required></div>
+   </div>
+   <div class="row">
+    <div><label for="q-pickup">Pickup address / landmark *</label><input id="q-pickup" name="pickup" required></div>
+    <div><label for="q-drop">Destination *</label><input id="q-drop" name="drop" required></div>
+   </div>
+   <div class="row">
+    <div><label for="q-date">Pickup date *</label><input id="q-date" name="date" type="date" required></div>
+    <div><label for="q-time">Pickup time *</label><input id="q-time" name="time" type="time" required></div>
+   </div>
+   <div class="row">
+    <div><label for="q-trip">Trip type *</label><select id="q-trip" name="trip"><option>Local (within city)</option><option>Outstation one-way</option><option>Outstation round trip</option><option>Multi-day tour</option><option>Airport / railway transfer</option><option>Group travel</option><option>Pilgrimage</option><option>Corporate / event</option></select></div>
+    <div><label for="q-vehicle">Preferred vehicle</label><select id="q-vehicle" name="vehicle"><option>Any suitable vehicle</option>{"".join(f"<option>{f[0]}</option>" for f in FLEET)}</select></div>
+   </div>
+   <div class="row">
+    <div><label for="q-adults">Passengers</label><input id="q-adults" name="adults" type="number" min="1" value="1"></div>
+    <div><label for="q-luggage">Luggage (count and size)</label><input id="q-luggage" name="luggage"></div>
+   </div>
+   <label style="font-weight:400"><input type="checkbox" required style="width:auto;margin-right:6px"> I agree to be contacted about this enquiry and have read the <a href="policies.html#privacy">Privacy Policy</a>.</label>
+   <button class="btn" type="submit" style="margin-top:8px">Send enquiry on WhatsApp</button>
+  </form>
  </div>
 </section>
 <section>
@@ -301,6 +331,13 @@ def build():
   <p class="lead">Vehicles available for booking. Assigned vehicle and seating are confirmed at booking.</p>
   <div class="grid">{fleet_cards}</div>
   <p style="margin-top:20px"><a href="fleet.html">View the full fleet →</a></p>
+ </div>
+</section>
+<section>
+ <div class="wrap">
+  <h2>Popular destinations</h2>
+  <p class="lead">Himachal Pradesh: Shimla, Manali, Dharamshala, Spiti · Uttarakhand: Haridwar, Rishikesh, Dehradun, Mussoorie, Nainital · Rajasthan: Jaipur, Udaipur, Jodhpur, Pushkar · Punjab and Haryana: Amritsar, Chandigarh, Kurukshetra · Delhi NCR</p>
+  <p><a href="tours.html">See tour packages and routes →</a></p>
  </div>
 </section>
 <section class="alt">
@@ -371,6 +408,8 @@ def build():
         f'<p>{best}</p><a class="btn" href="booking.html" style="font-size:14px;padding:8px 14px;color:var(--navy)">Request this vehicle</a></div>'
         for name, cat, seat, best, img in FLEET
     )
+    rows += ("<tr><td><strong>Mini bus</strong></td><td>Group vehicle</td><td>Common layouts around 18–32 seats</td><td>School, corporate, event and group movement.</td></tr>"
+             "<tr><td><strong>Bus / coach</strong></td><td>Group vehicle</td><td>Common layouts around 35–55 seats</td><td>Large groups and long-distance tours.</td></tr>")
     fleet = f"""
 <div class="page-hero"><div class="wrap"><h1>Our Fleet</h1><p>From hatchbacks and sedans to MPVs, SUVs and tempo travellers</p></div></div>
 <section><div class="wrap"><div class="grid">{cards}</div></div></section>
