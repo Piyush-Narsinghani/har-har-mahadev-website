@@ -11,6 +11,8 @@ PHONE_DISPLAY = "+91 82787 78923"
 PHONE_TEL = "+918278778923"
 WA_NUMBER = "918278778923"
 EMAIL = "harharmahadev05@gmail.com"
+IG_URL = "https://www.instagram.com/harharmahadevtravels05/"
+FB_URL = "https://www.facebook.com/profile.php?id=61597252114416"
 ADDRESS = ("Har Har Mahadev Travels, 12/02 Near Old Bus Stand, "
            "Landmark: Shimla – Kalkaji Railway Station, Shimla, Himachal Pradesh 171001, India")
 MAPS_URL = ("https://www.google.com/maps/search/?api=1&query="
@@ -132,10 +134,11 @@ def footer():
    <h4>Har Har Mahadev Tours &amp; Travels</h4>
    <p>Owned and managed by Honey Rajput.<br>{ADDRESS}</p>
    <p>Call / WhatsApp: <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a><br>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+   <p>Open 24/7<br>Instagram: <a href="{IG_URL}">harharmahadevtravels05</a><br>Facebook: <a href="{FB_URL}">Har Har Mahadev Travels</a></p>
   </div>
   <div>
    <h4>Services</h4>
-   <p>Local Taxi • Outstation Cabs • Airport Transfers • Sightseeing • Pilgrimage Tours • Tempo Traveller • Bus Rentals</p>
+   <p>Local Taxi • Outstation Cabs • Airport Transfers • Sightseeing • Pilgrimage Tours • Tempo Traveller</p>
   </div>
   <div>
    <h4>Quick links</h4>
@@ -236,16 +239,20 @@ FLEET = [
     ("Swift Dzire", "Compact sedan", "4 passengers + driver", "Airport transfers, city use and short trips.", "assets/2.jpeg"),
     ("Ertiga", "MPV", "6–7 passengers + driver", "Families and longer journeys with more luggage.", "assets/1.jpeg"),
     ("Toyota Innova", "MPV", "6–7 passengers + driver", "Family holidays, outstation trips and extra luggage.", "assets/1.jpeg"),
+    ("Toyota Innova Crysta", "MPV", "Confirmed at booking", "Family holidays, outstation trips and extra luggage.", "assets/1.jpeg"),
+    ("Toyota Innova Hycross", "MPV", "Confirmed at booking", "Comfortable long-distance family travel.", "assets/1.jpeg"),
     ("Thar", "SUV", "4 passengers + driver", "Hill roads and adventurous mountain trips.", "assets/2.jpeg"),
-    ("Renault Duster", "SUV", "5 passengers + driver", "Comfortable SUV travel for small families.", "assets/2.jpeg"),
     ("Mahindra Bolero", "Utility SUV", "7 passengers + driver (approx.)", "Rugged, roomy rides for groups and rough roads.", "assets/owner_with_car.jpeg"),
-    ("Tempo Traveller", "Group vehicle", "Layout-dependent; common layouts 9–26 seats", "Family and group tours; layout and luggage vary.", "assets/1.jpeg"),
+    ("Maruti Jimny", "Compact SUV", "Confirmed at booking", "Hill roads and adventurous mountain trips.", "assets/2.jpeg"),
+    ("Mahindra Scorpio", "SUV", "Confirmed at booking", "Rugged SUV travel for groups and rough roads.", "assets/2.jpeg"),
+    ("Maruti Van", "Van", "Confirmed at booking", "Small group and luggage-heavy trips.", "assets/1.jpeg"),
+    ("Tempo Traveller", "Group vehicle", "Confirmed at booking", "Family and group tours; layout and luggage vary.", "assets/1.jpeg"),
 ]
 
 
 def build():
     os.makedirs(OUT, exist_ok=True)
-    vehicle_names = [f[0] for f in FLEET] + ["Mini bus", "Bus / coach"]
+    vehicle_names = [f[0] for f in FLEET]
 
     # ---------- HOME ----------
     fleet_cards = "".join(
@@ -258,7 +265,7 @@ def build():
         ("Outstation one-way & round trip", "Intercity travel and multi-day journeys with agreed kilometres, halts and driver arrangements."),
         ("Airport & railway transfers", "Pickup and drop coordinated with your flight or train details."),
         ("Pilgrimage & sightseeing", "Temple circuits, hill-station visits, heritage routes and custom itineraries."),
-        ("Corporate & group travel", "Employee movement, events, weddings, tempo travellers and buses."),
+        ("Corporate & group travel", "Employee movement, events, weddings and tempo travellers."),
         ("Custom tour packages", "Multi-destination trips with itinerary, vehicle and inclusions confirmed in writing."),
     ]
     svc_cards = "".join(f'<div class="card"><h3>{t}</h3><p>{d}</p></div>' for t, d in services_preview)
@@ -266,7 +273,7 @@ def build():
 <section class="hero" style="padding:90px 0">
  <div class="wrap">
   <h1>Your Journey, Our Responsibility</h1>
-  <p>Cars, SUVs, tempo travellers and buses for local, outstation, airport, pilgrimage and group travel. Safe rides. Memorable journeys.</p>
+  <p>Cars, SUVs and tempo travellers for local, outstation, airport, pilgrimage and group travel. Safe rides. Memorable journeys.</p>
   <a class="btn" href="booking.html">Get a Quote</a>
   <a class="btn alt" href="booking.html">Book a Cab</a>
   <a class="btn wa" href="https://wa.me/{WA_NUMBER}" target="_blank" rel="noopener">WhatsApp Us</a>
@@ -364,7 +371,7 @@ def build():
  </div>
 </section>"""
     page("index.html", "Har Har Mahadev Tours & Travels | Car Rental & Outstation Taxi Services",
-         "Book cars, SUVs, tempo travellers and buses for local, outstation, airport, pilgrimage and group travel. Contact Har Har Mahadev Tours & Travels for a trip quote.",
+         "Book cars, SUVs and tempo travellers for local, outstation, airport, pilgrimage and group travel. Contact Har Har Mahadev Tours & Travels for a trip quote.",
          "index.html", home)
 
     # ---------- ABOUT ----------
@@ -408,15 +415,13 @@ def build():
         f'<p>{best}</p><a class="btn" href="booking.html" style="font-size:14px;padding:8px 14px;color:var(--navy)">Request this vehicle</a></div>'
         for name, cat, seat, best, img in FLEET
     )
-    rows += ("<tr><td><strong>Mini bus</strong></td><td>Group vehicle</td><td>Common layouts around 18–32 seats</td><td>School, corporate, event and group movement.</td></tr>"
-             "<tr><td><strong>Bus / coach</strong></td><td>Group vehicle</td><td>Common layouts around 35–55 seats</td><td>Large groups and long-distance tours.</td></tr>")
     fleet = f"""
 <div class="page-hero"><div class="wrap"><h1>Our Fleet</h1><p>From hatchbacks and sedans to MPVs, SUVs and tempo travellers</p></div></div>
 <section><div class="wrap"><div class="grid">{cards}</div></div></section>
 <section class="alt"><div class="wrap">
  <h2>Quick Comparison</h2>
  <table><thead><tr><th>Vehicle</th><th>Category</th><th>Indicative seating</th><th>Best for</th></tr></thead><tbody>{rows}</tbody></table>
- <p style="margin-top:14px;font-size:14px;color:var(--muted)">Seating is indicative. Never exceed the approved seating capacity recorded in the vehicle documents. Confirm luggage space, AC, child-seat availability and accessibility needs before booking. Fares are not listed; request a quote for your route.</p>
+ <p style="margin-top:14px;font-size:14px;color:var(--muted)">Both AC and non-AC vehicles are available. Seating is indicative. Never exceed the approved seating capacity recorded in the vehicle documents. Confirm luggage space, AC, child-seat availability and accessibility needs before booking. Fares are not listed; request a quote for your route.</p>
 </div></section>
 <section><div class="wrap" style="max-width:820px">
  <h2>Choosing the right vehicle</h2>
@@ -427,7 +432,7 @@ def build():
  </ul>
 </div></section>"""
     page("fleet.html", "Our Fleet | Har Har Mahadev Tours & Travels",
-         "Browse Innova, Swift Dzire, Wagon R, Ertiga, Thar, Duster, Bolero and Tempo Traveller for local, outstation and group travel.",
+         "Browse Innova, Innova Crysta, Innova Hycross, Swift Dzire, Wagon R, Ertiga, Thar, Bolero, Jimny, Scorpio, Maruti Van and Tempo Traveller for local, outstation and group travel.",
          "fleet.html", fleet)
 
     # ---------- SERVICES ----------
@@ -514,14 +519,14 @@ def build():
     faqs = [
         ("Do you provide cars for outstation trips?", "Yes. Local, one-way, round-trip and multi-day journeys can be requested. Availability and route suitability are confirmed before booking."),
         ("Are your vehicles available for all-India travel?", "Selected vehicles can be arranged for inter-state travel where the vehicle holds the required valid permits and documents. Permit coverage and destination restrictions are checked for the specific trip."),
-        ("Which vehicles can I book?", "Innova, Swift Dzire, Wagon R, Ertiga, Thar, Duster, Bolero and Tempo Traveller, among others. Actual availability on your dates is confirmed at booking."),
+        ("Which vehicles can I book?", "Innova, Innova Crysta, Innova Hycross, Swift Dzire, Wagon R, Ertiga, Thar, Bolero, Jimny, Scorpio, Maruti Van and Tempo Traveller. Actual availability on your dates is confirmed at booking."),
         ("How many passengers can travel?", "It depends on the registered seating capacity of the assigned vehicle. Share your passenger and luggage counts so we can recommend a suitable vehicle."),
         ("How do I get a fare?", "Send the route, date, time, passenger count, trip type and preferred vehicle. We will provide a written quotation with inclusions and exclusions."),
         ("Does the fare include tolls, parking and state taxes?", "The quotation specifies each inclusion. Check it before confirming; excluded charges may be payable separately as disclosed."),
         ("Is an advance required?", "An advance may be required to confirm a booking. The amount and due date are shared in the written quotation."),
         ("Can I change my pickup time or itinerary?", "Contact us as early as possible. Changes depend on driver, vehicle, route and permit availability and may change the fare."),
         ("Can I book an airport pickup?", "Yes. Share your flight details, terminal, pickup time, passenger count and luggage. Any flight-delay waiting arrangement is stated in the quote."),
-        ("Are vehicles air-conditioned?", "Many categories offer AC, but equipment varies by vehicle. Confirm AC and other features before paying the advance."),
+        ("Are vehicles air-conditioned?", "Both AC and non-AC vehicles are available. Tell us which you need when you enquire."),
         ("Can I request a female driver or child seat?", "You may request these at the enquiry stage. Arrangements are subject to availability and are confirmed in writing."),
         ("Are pets allowed?", "Pet travel must be requested in advance and is subject to vehicle and operator approval."),
         ("What if the vehicle breaks down?", "Contact the support number in your confirmation. We will make reasonable efforts to arrange assistance or an alternative, subject to local availability and conditions."),
@@ -558,6 +563,7 @@ def build():
  <div>
   <h2>Send us a message</h2>
   <p>Prefer a quick reply? Use the quote form on our <a href="booking.html">booking page</a>; it opens WhatsApp with your details filled in.</p>
+  <p><strong>Open 24/7</strong><br>Instagram: <a href="{IG_URL}">harharmahadevtravels05</a> · Facebook: <a href="{FB_URL}">Har Har Mahadev Travels</a></p>
   <img src="assets/owner.jpeg" alt="Honey Rajput" style="max-height:340px;width:100%;object-fit:cover;border-radius:14px">
  </div>
 </div></section>"""
@@ -613,7 +619,7 @@ def build():
  <h3>Marketing</h3><p>Promotional messages are sent only with appropriate consent, and you can opt out at any time.</p>
  <h3>Your requests</h3><p>To access, correct or delete your information, or to raise a grievance, contact {EMAIL} or {PHONE_DISPLAY}.</p>
  <p>We never ask for card PINs, OTPs or unnecessary identity documents through this website. Online payments go through a reputable payment gateway, which has its own terms and privacy notice.</p>
- <p style="font-size:14px;color:var(--muted)">Terms effective date: [DD Month YYYY] · Cancellation &amp; Refund effective date: [DD Month YYYY] · Privacy Policy effective date: [DD Month YYYY]</p>
+ <p style="font-size:14px;color:var(--muted)">Last Updated Terms &amp; Conditions: Effective Date – 08 December 2026<br>Last Updated Cancellation &amp; Refund Policy: Effective Date – 08 December 2026<br>Last updated Privacy Policy: Effective Date – 08 December 2026</p>
 </div></section>"""
     page("policies.html", "Policies | Har Har Mahadev Tours & Travels",
          "Terms & Conditions, Cancellation & Refund Policy and Privacy Policy for Har Har Mahadev Tours & Travels.",
