@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact Us | Har Har Mahadev Tours & Travels</title>
+<meta name="description" content="Contact Har Har Mahadev Tours & Travels in Shimla. Call or WhatsApp +91 82787 78923 or email for a trip quote.">
+<link rel="icon" href="assets/logo.jpeg">
+<style>
+:root{--navy:#0b2a4a;--navy2:#143d66;--saffron:#f5a623;--cream:#fff8ee;--ink:#1d2733;--muted:#5b6777;--line:#e3e8ef}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+img{max-width:100%;display:block}
+a{color:var(--navy2)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.brand img{height:54px;width:54px;border-radius:50%;background:#fff;object-fit:cover}
+.brand b{display:block;font-size:17px;letter-spacing:.3px}
+.brand small{color:#cfe0f3;font-size:12px}
+nav a{color:#fff;text-decoration:none;margin-left:16px;font-size:15px;padding:4px 0;display:inline-block}
+nav a:hover,nav a.active{color:var(--saffron)}
+.strip{background:var(--saffron);color:var(--navy);font-size:14px;padding:7px 0;text-align:center;font-weight:600}
+.strip a{color:var(--navy)}
+.hero{background:linear-gradient(rgba(11,42,74,.72),rgba(11,42,74,.72)),url(assets/1.jpeg) center 35%/cover;color:#fff;padding:96px 0;text-align:center}
+.hero h1{color:#fff;font-size:42px;margin:0 0 12px}
+.hero p{font-size:19px;max-width:700px;margin:0 auto 26px;color:#e7f0fa}
+.page-hero{background:var(--navy);color:#fff;padding:52px 0;text-align:center}
+.page-hero h1{color:#fff;margin:0 0 6px;font-size:36px}
+.page-hero p{margin:0;color:#cfe0f3}
+.btn{display:inline-block;background:var(--saffron);color:var(--navy);font-weight:700;text-decoration:none;padding:12px 22px;border-radius:8px;margin:6px;border:0;cursor:pointer;font-size:16px}
+.btn.alt{background:transparent;color:#fff;border:2px solid #fff}
+.btn.wa{background:#25d366;color:#fff}
+section{padding:56px 0}
+section.alt{background:var(--cream)}
+h1,h2,h3{color:var(--navy);line-height:1.25}
+h2{font-size:30px;margin:0 0 14px}
+h3{font-size:19px;margin:0 0 8px}
+p{margin:0 0 14px}
+.lead{font-size:18px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:0 2px 8px rgba(11,42,74,.05)}
+.card img{width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:14px}
+.tag{display:inline-block;background:var(--cream);color:var(--navy);border:1px solid #f0d9a8;border-radius:20px;font-size:13px;padding:2px 10px;margin:2px 4px 2px 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.split img{border-radius:14px;box-shadow:0 6px 20px rgba(11,42,74,.15)}
+ul.check{list-style:none;padding:0;margin:0}
+ul.check li{padding:6px 0 6px 28px;position:relative}
+ul.check li:before{content:"✓";position:absolute;left:0;color:var(--saffron);font-weight:800}
+ol.steps{padding-left:22px}
+ol.steps li{margin-bottom:10px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(11,42,74,.05);font-size:15px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--navy);color:#fff}
+form.booking{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 4px 16px rgba(11,42,74,.07)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:14px;font-weight:600;color:var(--navy);margin-bottom:4px}
+input,select,textarea{width:100%;padding:10px 12px;border:1px solid #c9d3df;border-radius:8px;font:inherit;margin-bottom:12px;background:#fff}
+textarea{min-height:80px}
+.note{background:#fff7e6;border-left:4px solid var(--saffron);padding:12px 16px;border-radius:6px;font-size:15px}
+details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:10px}
+details summary{cursor:pointer;font-weight:700;color:var(--navy)}
+details p{margin:10px 0 0}
+.policy h3{margin-top:26px}
+footer{background:var(--navy);color:#cfe0f3;padding:40px 0 22px;font-size:15px}
+footer a{color:#fff}
+footer h4{color:#fff;margin:0 0 8px}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px}
+.copy{border-top:1px solid #244b72;margin-top:24px;padding-top:14px;font-size:13px;text-align:center}
+@media(max-width:800px){
+ .split,.fgrid,.row{grid-template-columns:1fr}
+ .hero h1{font-size:30px}.page-hero h1{font-size:28px}
+ nav a{margin-left:10px;font-size:14px}
+ .top{justify-content:center}
+}
+</style>
+</head><body>
+
+<div class="strip">Call / WhatsApp <a href="tel:+918278778923">+91 82787 78923</a> &nbsp;|&nbsp; <a href="mailto:harharmahadev05@gmail.com">harharmahadev05@gmail.com</a> &nbsp;|&nbsp; Serving all of India on selected routes</div>
+<header><div class="wrap top">
+  <a class="brand" href="index.html"><img src="assets/logo.jpeg" alt="Har Har Mahadev Tours and Travels logo">
+    <span><b>Har Har Mahadev</b><small>Tours &amp; Travels</small></span></a>
+  <nav><a href="index.html">Home</a><a href="about.html">About Us</a><a href="fleet.html">Our Fleet</a><a href="services.html">Services</a><a href="tours.html">Tour Packages</a><a href="booking.html">How Booking Works</a><a href="faq.html">FAQs</a><a href="contact.html" class=active>Contact Us</a><a href="policies.html">Policies</a></nav>
+</div></header>
+
+<div class="page-hero"><div class="wrap"><h1>Contact Us</h1><p>Call, WhatsApp or email us to plan your trip</p></div></div>
+<section><div class="wrap split">
+ <div>
+  <h2>Har Har Mahadev Tours &amp; Travels</h2>
+  <p><strong>Owner:</strong> Honey Rajput</p>
+  <p><strong>Office address:</strong><br>Har Har Mahadev Travels, 12/02 Near Old Bus Stand, Landmark: Shimla – Kalkaji Railway Station, Shimla, Himachal Pradesh 171001, India</p>
+  <p><strong>Phone / WhatsApp:</strong> <a href="tel:+918278778923">+91 82787 78923</a></p>
+  <p><strong>Email:</strong> <a href="mailto:harharmahadev05@gmail.com">harharmahadev05@gmail.com</a></p>
+  <p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Har+Har+Mahadev+Travels+Near+Old+Bus+Stand+Shimla+Himachal+Pradesh+171001" target="_blank" rel="noopener" style="color:var(--navy)">Open in Google Maps</a>
+     <a class="btn wa" href="https://wa.me/918278778923" target="_blank" rel="noopener">WhatsApp us</a></p>
+  <div class="note" style="margin-top:18px"><strong>Enquiry acknowledgement:</strong> Thank you for contacting Har Har Mahadev Tours &amp; Travels. We have received your enquiry. Our team will check the route, vehicle availability and fare details and contact you shortly. Your trip is confirmed only after you receive a booking confirmation from us.</div>
+ </div>
+ <div>
+  <h2>Send us a message</h2>
+  <p>Prefer a quick reply? Use the quote form on our <a href="booking.html">booking page</a>; it opens WhatsApp with your details filled in.</p>
+  <img src="assets/owner.jpeg" alt="Honey Rajput" style="max-height:340px;width:100%;object-fit:cover;border-radius:14px">
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <div class="fgrid">
+  <div>
+   <h4>Har Har Mahadev Tours &amp; Travels</h4>
+   <p>Owned and managed by Honey Rajput.<br>Har Har Mahadev Travels, 12/02 Near Old Bus Stand, Landmark: Shimla – Kalkaji Railway Station, Shimla, Himachal Pradesh 171001, India</p>
+   <p>Call / WhatsApp: <a href="tel:+918278778923">+91 82787 78923</a><br>Email: <a href="mailto:harharmahadev05@gmail.com">harharmahadev05@gmail.com</a></p>
+  </div>
+  <div>
+   <h4>Services</h4>
+   <p>Local Taxi • Outstation Cabs • Airport Transfers • Sightseeing • Pilgrimage Tours • Tempo Traveller • Bus Rentals</p>
+  </div>
+  <div>
+   <h4>Quick links</h4>
+   <p><a href="fleet.html">Fleet</a> · <a href="tours.html">Tour Packages</a> · <a href="faq.html">FAQs</a><br>
+   <a href="policies.html#terms">Terms &amp; Conditions</a> · <a href="policies.html#cancellation">Cancellation &amp; Refund</a> · <a href="policies.html#privacy">Privacy Policy</a></p>
+  </div>
+ </div>
+ <p style="margin-top:18px;font-size:14px"><em>Vehicle and route availability is subject to confirmation, valid permits, applicable laws, road conditions and local restrictions.</em></p>
+ <div class="copy">© 2026 Har Har Mahadev Tours &amp; Travels. All rights reserved.</div>
+</div></footer>
+<script>
+function sendWhatsApp(e){
+  e.preventDefault();
+  const f=e.target, v=n=>(f.elements[n]?f.elements[n].value.trim():"");
+  const msg=[
+    "*New trip enquiry – Har Har Mahadev Tours & Travels*",
+    "Name: "+v("name"),
+    "Mobile: "+v("mobile"),
+    "Email: "+v("email"),
+    "Pickup: "+v("pickup"),
+    "Destination / stops: "+v("drop"),
+    "Date: "+v("date")+"  Time: "+v("time"),
+    "Trip type: "+v("trip"),
+    "Adults: "+v("adults")+"  Children: "+v("children"),
+    "Luggage: "+v("luggage"),
+    "Preferred vehicle: "+v("vehicle"),
+    "Special requirements: "+v("requirements"),
+    "Flight/train details: "+v("flight")
+  ].join("\n");
+  window.open("https://wa.me/918278778923?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
+</body></html>
