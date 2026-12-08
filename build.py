@@ -80,6 +80,7 @@ footer a{color:#fff}
 footer h4{color:#fff;margin:0 0 8px}
 .fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px}
 .copy{border-top:1px solid #244b72;margin-top:24px;padding-top:14px;font-size:13px;text-align:center}
+.cta-bar{display:none}
 @media(max-width:800px){
  .split,.fgrid,.row{grid-template-columns:1fr}
  .hero h1{font-size:30px}.page-hero h1{font-size:28px}
@@ -93,7 +94,6 @@ footer h4{color:#fff;margin:0 0 8px}
  .cta-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:8px 10px;background:#fff;box-shadow:0 -2px 10px rgba(23,54,93,.15)}
  body{padding-bottom:64px}
 }
-.cta-bar{display:none}
 .cta-bar a{flex:1;text-align:center;padding:12px 8px;min-height:44px;border-radius:8px;font-weight:700;text-decoration:none;color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center}
 """
 
