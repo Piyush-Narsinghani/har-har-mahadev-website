@@ -18,7 +18,9 @@ header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-sh
 .brand img{height:54px;width:54px;border-radius:50%;background:#fff;object-fit:cover}
 .brand b{display:block;font-size:17px;letter-spacing:.3px}
 .brand small{color:#cfe0f3;font-size:12px}
-nav a{color:#fff;text-decoration:none;margin-left:16px;font-size:15px;padding:4px 0;display:inline-block}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 14px}
+nav a{color:#fff;text-decoration:none;font-size:15px;padding:4px 0;display:inline-block;white-space:nowrap}
+.tw{overflow-x:auto;max-width:100%}
 nav a:hover,nav a.active{color:var(--saffron)}
 .strip{background:var(--saffron);color:var(--navy);font-size:14px;padding:7px 0;text-align:center;font-weight:600}
 .strip a{color:var(--navy)}
@@ -70,7 +72,8 @@ footer h4{color:#fff;margin:0 0 8px}
 @media(max-width:800px){
  .split,.fgrid,.row{grid-template-columns:1fr}
  .hero h1{font-size:30px}.page-hero h1{font-size:28px}
- nav a{margin-left:10px;font-size:14px}
+ nav{justify-content:center;gap:4px 12px}
+ nav a{font-size:14px}
  .top{justify-content:center}
 }
 </style>

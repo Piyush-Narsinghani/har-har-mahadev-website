@@ -18,7 +18,9 @@ header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-sh
 .brand img{height:54px;width:54px;border-radius:50%;background:#fff;object-fit:cover}
 .brand b{display:block;font-size:17px;letter-spacing:.3px}
 .brand small{color:#cfe0f3;font-size:12px}
-nav a{color:#fff;text-decoration:none;margin-left:16px;font-size:15px;padding:4px 0;display:inline-block}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 14px}
+nav a{color:#fff;text-decoration:none;font-size:15px;padding:4px 0;display:inline-block;white-space:nowrap}
+.tw{overflow-x:auto;max-width:100%}
 nav a:hover,nav a.active{color:var(--saffron)}
 .strip{background:var(--saffron);color:var(--navy);font-size:14px;padding:7px 0;text-align:center;font-weight:600}
 .strip a{color:var(--navy)}
@@ -70,7 +72,8 @@ footer h4{color:#fff;margin:0 0 8px}
 @media(max-width:800px){
  .split,.fgrid,.row{grid-template-columns:1fr}
  .hero h1{font-size:30px}.page-hero h1{font-size:28px}
- nav a{margin-left:10px;font-size:14px}
+ nav{justify-content:center;gap:4px 12px}
+ nav a{font-size:14px}
  .top{justify-content:center}
 }
 </style>
@@ -105,13 +108,13 @@ footer h4{color:#fff;margin:0 0 8px}
 
  <h2 id="cancellation" style="margin-top:44px">Cancellation &amp; Refund Policy</h2>
  <p>Cancellation windows below are proposed and may be revised to match actual operating costs. The applicable schedule is shown in every quotation and booking confirmation.</p>
- <table><thead><tr><th>When the customer cancels</th><th>Refund treatment</th></tr></thead><tbody>
+ <div class="tw"><table><thead><tr><th>When the customer cancels</th><th>Refund treatment</th></tr></thead><tbody>
   <tr><td>More than 72 hours before pickup</td><td>Advance refunded, less any clearly disclosed, reasonable, non-recoverable booking or payment costs.</td></tr>
   <tr><td>24–72 hours before pickup</td><td>A disclosed cancellation charge may apply; the remaining eligible amount is refunded.</td></tr>
   <tr><td>Less than 24 hours before pickup, or after dispatch</td><td>A higher disclosed charge may apply, within the booking terms and applicable law.</td></tr>
   <tr><td>No-show or customer unreachable</td><td>May be treated as a late cancellation after the confirmed waiting period, if disclosed in advance.</td></tr>
   <tr><td>Trip shortened after start</td><td>Charges for services already provided and committed costs may be deducted; any eligible balance is assessed.</td></tr>
- </tbody></table>
+ </tbody></table></div>
  <h3 style="margin-top:20px">Cancellation by the company</h3><p>If the company cancels a confirmed trip and cannot offer an alternative the customer accepts, the customer receives a refund of the amount paid for the service not provided. If the customer accepts an alternative, any fare difference is agreed in advance.</p>
  <h3>How to request a refund</h3>
  <ul class="check">

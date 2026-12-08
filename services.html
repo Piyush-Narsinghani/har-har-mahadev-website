@@ -18,7 +18,9 @@ header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-sh
 .brand img{height:54px;width:54px;border-radius:50%;background:#fff;object-fit:cover}
 .brand b{display:block;font-size:17px;letter-spacing:.3px}
 .brand small{color:#cfe0f3;font-size:12px}
-nav a{color:#fff;text-decoration:none;margin-left:16px;font-size:15px;padding:4px 0;display:inline-block}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 14px}
+nav a{color:#fff;text-decoration:none;font-size:15px;padding:4px 0;display:inline-block;white-space:nowrap}
+.tw{overflow-x:auto;max-width:100%}
 nav a:hover,nav a.active{color:var(--saffron)}
 .strip{background:var(--saffron);color:var(--navy);font-size:14px;padding:7px 0;text-align:center;font-weight:600}
 .strip a{color:var(--navy)}
@@ -70,7 +72,8 @@ footer h4{color:#fff;margin:0 0 8px}
 @media(max-width:800px){
  .split,.fgrid,.row{grid-template-columns:1fr}
  .hero h1{font-size:30px}.page-hero h1{font-size:28px}
- nav a{margin-left:10px;font-size:14px}
+ nav{justify-content:center;gap:4px 12px}
+ nav a{font-size:14px}
  .top{justify-content:center}
 }
 </style>
@@ -85,7 +88,7 @@ footer h4{color:#fff;margin:0 0 8px}
 
 <div class="page-hero"><div class="wrap"><h1>Our Services</h1><p>Local, outstation, airport, pilgrimage, corporate and group travel</p></div></div>
 <section><div class="wrap">
- <table><thead><tr><th>Service</th><th>What it includes</th></tr></thead><tbody><tr><td><strong>Local / within-city rentals</strong></td><td>Point-to-point rides, hourly packages and full-day local use, as quoted.</td></tr><tr><td><strong>Outstation one-way</strong></td><td>One-way intercity travel, subject to route, vehicle and permit availability. Any return or dead-kilometre charge is disclosed in the quote.</td></tr><tr><td><strong>Outstation round trip</strong></td><td>Multi-day or return journeys with agreed kilometres, days, halts and driver arrangements.</td></tr><tr><td><strong>Airport and railway transfers</strong></td><td>Pickup and drop coordinated from the flight or train details you share.</td></tr><tr><td><strong>Tourism and sightseeing</strong></td><td>City tours, hill-station visits, heritage circuits and customised itineraries.</td></tr><tr><td><strong>Pilgrimage tours</strong></td><td>Customised journeys to temples, shrines and pilgrimage destinations, subject to access, road and local restrictions.</td></tr><tr><td><strong>Corporate and event travel</strong></td><td>Employee movement, meetings, conferences, weddings and event transportation.</td></tr><tr><td><strong>Group travel</strong></td><td>Tempo travellers and larger vehicles for families, institutions and groups, subject to applicable approvals.</td></tr><tr><td><strong>Custom packages</strong></td><td>Multi-destination trips with itinerary, vehicle, driver and inclusions confirmed in writing.</td></tr></tbody></table>
+ <div class="tw"><table><thead><tr><th>Service</th><th>What it includes</th></tr></thead><tbody><tr><td><strong>Local / within-city rentals</strong></td><td>Point-to-point rides, hourly packages and full-day local use, as quoted.</td></tr><tr><td><strong>Outstation one-way</strong></td><td>One-way intercity travel, subject to route, vehicle and permit availability. Any return or dead-kilometre charge is disclosed in the quote.</td></tr><tr><td><strong>Outstation round trip</strong></td><td>Multi-day or return journeys with agreed kilometres, days, halts and driver arrangements.</td></tr><tr><td><strong>Airport and railway transfers</strong></td><td>Pickup and drop coordinated from the flight or train details you share.</td></tr><tr><td><strong>Tourism and sightseeing</strong></td><td>City tours, hill-station visits, heritage circuits and customised itineraries.</td></tr><tr><td><strong>Pilgrimage tours</strong></td><td>Customised journeys to temples, shrines and pilgrimage destinations, subject to access, road and local restrictions.</td></tr><tr><td><strong>Corporate and event travel</strong></td><td>Employee movement, meetings, conferences, weddings and event transportation.</td></tr><tr><td><strong>Group travel</strong></td><td>Tempo travellers and larger vehicles for families, institutions and groups, subject to applicable approvals.</td></tr><tr><td><strong>Custom packages</strong></td><td>Multi-destination trips with itinerary, vehicle, driver and inclusions confirmed in writing.</td></tr></tbody></table></div>
 </div></section>
 <section class="alt"><div class="wrap split">
  <img src="assets/2.jpeg" alt="Swift Dzire on a Himalayan mountain road" style="width:100%">
