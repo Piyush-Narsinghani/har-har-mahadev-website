@@ -575,7 +575,7 @@ def build():
   <h2>Send us a message</h2>
   <p>Prefer a quick reply? Use the quote form on our <a href="booking.html">booking page</a>; it opens WhatsApp with your details filled in.</p>
   <p><strong>Open 24/7</strong><br>Instagram: <a href="{IG_URL}">harharmahadevtravels05</a> · Facebook: <a href="{FB_URL}">Har Har Mahadev Travels</a></p>
-  <img src="assets/owner.jpeg" alt="Honey Rajput" style="max-height:340px;width:100%;object-fit:cover;border-radius:14px">
+  <img src="assets/owner.jpeg" alt="Honey Rajput" style="max-height:340px;width:100%;object-fit:cover;object-position:50% 22%;border-radius:14px">
  </div>
 </div></section>"""
     page("contact.html", "Contact Us | Har Har Mahadev Tours & Travels",
