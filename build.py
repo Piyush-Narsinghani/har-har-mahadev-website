@@ -362,6 +362,17 @@ def build():
   </div>
  </div>
 </section>
+<section class="alt">
+ <div class="wrap">
+  <h2>Customer Reviews</h2>
+  <p class="note">Placeholder text only. Replace with verified customer reviews before going live.</p>
+  <div class="grid">
+   <div class="card"><h3>Customer Name</h3><span class="tag">Trip type</span><p style="margin-top:8px">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p></div>
+   <div class="card"><h3>Customer Name</h3><span class="tag">Trip type</span><p style="margin-top:8px">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p></div>
+   <div class="card"><h3>Customer Name</h3><span class="tag">Trip type</span><p style="margin-top:8px">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla.</p></div>
+  </div>
+ </div>
+</section>
 <section>
  <div class="wrap" style="text-align:center">
   <h2>Ready to plan your trip?</h2>
